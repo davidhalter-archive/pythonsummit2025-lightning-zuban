@@ -37,54 +37,64 @@ Note:
 - IPython / VSCode
 ---
 
-## 2022
+## The New Type Checkers
 
-### Mypy in Rust
+Replace Mypy and PyRight
 
-- Passing 20% of Mypy's test suite
-- Tests run 650x faster than Mypy
-
-Note:
-Do not underestimate me, it will be finished
----
-
-## 2024
-
-### Mypy in Rust
-
-- Passing <strike>20%</strike> 90% of Mypy's relevant tests
-- Tests run <strike>650x</strike> 230x faster than Mypy
+- Ty by Astral
+- PyreFly by Meta
+- Zuban by Me
 
 ---
 
-### Goal: ZubanLS
+## Ty
 
-- A Python Language Server written in Rust
-- <a href="https://zubanls.com">zubanls.com</a>
-- <a href="mailto:info@zubanls.com">info@zubanls.com</a>
-- Twitter/GitHub: <a href="https://twitter.com/ZubanLS">@ZubanLS</a>
-
----
-
-## zmypy
-
-```sh
-zmypy foobar --strict --warn-unreachable
-```
-
-- 0.9s vs 40s when type checking Mypy (no cache)
-- Single Thread (optimizable)
-- Supports most mypy flags and features
-- Reducing false positives
+- Most hyped, because of `uv`
+- Lacks fundamental typing features
+- Lacks IDE tools: Completions, Goto, Renames, etc.
 
 ---
 
-## Outlook
+<img src="Pyrefly-Brandmark-Invert.svg" alt="PyreFly Logo" height="100" />
+</br>
 
-- Probably not Open Source (But fallback to Mypy)
-- zmypy is available very soon
-- Language Server hopefully in 2025
-- I am very interested to have a discussion
+- Mostly complete
+- Lacks recursive type aliases
+- Suports IDE tools: Completions, Goto, Renames, etc.
+
+---
+
+<img src="zuban_logo.svg" alt="Conformance Tests Screenshot" height="150" />
+
+- Cutest Logo
+- Mostly feature complete
+- Suports IDE tools: Completions, Goto, Renames, etc.
+
+---
+
+## Python Typing Conformance Tests
+
+- Ensures type checkers work the same
+- Ty is not in there yet, because they would look really bad
+
+---
+
+<img src="conformance-tests.png" alt="Conformance Tests Screenshot" height="670" />
+
+---
+
+# Performance
+
+- All three are really fast
+- Ty is fastest currently (threading)
+- Zuban uses 2x less memory/CPU
+- Depending on Notebook Zuban might be the fastest
+
+---
+
+## Conclusion
+
+- Choose any of these, but wait with Ty for a year
 
 ---
 
